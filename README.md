@@ -1,4 +1,4 @@
-# 📺 BackUpYTDLNA
+# 📺 BackUpYT
 # THIS IS 100% AI-CREATED (i only tested and made SOME parts of a code)
 #AI-CREATED
 
@@ -8,7 +8,7 @@
 
 A lightweight yet powerful YouTube media server and downloader for **OpenWrt**-based routers.
 
-This project allows you to remotely download YouTube videos directly to your router (bypassing restrictions and 403 errors), automatically fetch metadata (author, views, upload date), generate a beautiful web gallery, and stream content to TVs and devices via DLNA (MiniDLNA).
+This project allows you to remotely download YouTube videos directly to your router (bypassing restrictions and 403 errors), automatically fetch metadata (author, views, upload date), generate a beautiful web gallery, and stream content to TVs and devices.
 
 ![GitHub last commit](https://img.shields.io/github/last-commit/your-username/your-repo-name?style=flat-square&color=blue)
 ![GitHub license](https://img.shields.io/github/license/your-username/your-repo-name?style=flat-square&color=green)
