@@ -4,6 +4,8 @@
 
 ![WARNING](https://raw.githubusercontent.com/h53667/YouTube-BackUp/refs/heads/main/INFO.png)
 
+## WHEN CHANGING LOOK CLOSER TO THAT YOU PUT TO channels.txt
+
 A lightweight yet powerful YouTube media server and downloader for **OpenWrt**-based routers.
 
 This project allows you to remotely download YouTube videos directly to your router (bypassing restrictions and 403 errors), automatically fetch metadata (author, views, upload date), generate a beautiful web gallery, and stream content to TVs and devices via DLNA (MiniDLNA).
