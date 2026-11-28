@@ -1,4 +1,7 @@
 # 📺 BackUpYTDLNA
+# THIS IS 100% AI-CREATED (i only tested and made SOME parts of a code)
+#AI-CREATED
+
 
 A lightweight yet powerful YouTube media server and downloader for **OpenWrt**-based routers.
 
@@ -14,7 +17,6 @@ This project allows you to remotely download YouTube videos directly to your rou
 - **User-Friendly Web UI:** A modern interface with dark/light themes, a built-in video player, and a live download log.
 - **Streaming Optimization:** Utilizes the `+faststart` flag for quick playback start and correct seeking.
 - **Channel Monitoring:** A built-in `check.sh` script to monitor new videos on specific YouTube channels.
-- **DLNA Integration:** Automatically restarts MiniDLNA after each download so videos instantly appear on your TV.
 - **Manual Upload:** Ability to upload your own video files via the web interface.
 
 ## 🏗 Architecture
@@ -23,7 +25,6 @@ This project allows you to remotely download YouTube videos directly to your rou
 - **`api.sh`** — CGI script (Backend) that manages downloads, serves the JSON list of videos, and handles metadata.
 - **`check.sh`** — Script for finding new videos on specified channels.
 - **`uhttpd`** — OpenWrt web server (handles the UI and downloads).
-- **`minidlna`** — Server for streaming video over the local network to TVs/set-top boxes.
 
 ## 🚀 Installation & Setup
 
