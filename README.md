@@ -2,9 +2,9 @@
 # THIS IS 100% AI-CREATED (i only tested and made SOME parts of a code)
 #AI-CREATED
 
-![WARNING](https://raw.githubusercontent.com/h53667/YouTube-BackUp/refs/heads/main/INFO.png)
-
 ## WHEN CHANGING LOOK CLOSER TO THAT YOU PUT TO channels.txt
+
+![WARNING](https://raw.githubusercontent.com/h53667/YouTube-BackUp/refs/heads/main/INFO.png)
 
 A lightweight yet powerful YouTube media server and downloader for **OpenWrt**-based routers.
 
