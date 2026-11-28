@@ -49,14 +49,24 @@ Place "yt-site" Folder into Your USB
 Then Plug It Out From PC and to Your Router
 Go to /luci/admin/system/mounts
 
-Im too Lazy to Write It Down, Just Follow These:
-![Setup0](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup1.png)
+# Im too Lazy to Write It Down, Just Follow These:
+## 1
+![Setup0](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup1.png) 
+## 2
 ![Setup1](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup2.png)
+## 3
 ![Setup2](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup3.png)
+## 4
 ![Setup3](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup4.png)
+## 5
 ![Setup4](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup5.png)
+## 6
 ![Setup5](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup6.png)
+## 7
 ![Setup6](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup7.png)
+## 8
 ![Setup7](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup8.png)
+## 9
 ![Setup8](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup9.png)
+## 10
 ![Setup9](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup10.png)
