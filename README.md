@@ -34,5 +34,29 @@ This project allows you to remotely download YouTube videos directly to your rou
 ### Prerequisites
 Make sure the following packages are installed on your router:
 ```bash
-opkg update
-opkg install yt-dlp ffmpeg curl minidlna uhttpd
+luci-app-uhttpd (FOR WEB-INTERFACE)
+block-mount (TO USE USB)
+kmod-usb2 (FOR USB ver. 2.x)
+kmod-usb3 (FOR USB ver. 3.x)
+!!OPTIONAL!!luci-app-samba4 (OPTIONAL!! for easier setup)
+!!OPTIONAL!!luci-app-zapret (if YouTube not aviable in your region)
+!!OPTIONAL!!sing-box OR sing-box-tiny (if YouTube not aviable in your region)
+```
+
+## Conf a USB flash
+Set Filesystem to "exfat"
+Place "yt-site" Folder into Your USB 
+Then Plug It Out From PC and to Your Router
+Go to /luci/admin/system/mounts
+
+Im too Lazy to Write It Down, Just Follow These:
+![Setup0](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup1.png)
+![Setup1](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup2.png)
+![Setup2](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup3.png)
+![Setup3](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup4.png)
+![Setup4](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup5.png)
+![Setup5](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup6.png)
+![Setup6](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup7.png)
+![Setup7](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup8.png)
+![Setup8](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup9.png)
+![Setup9](https://github.com/h53667/YouTube-BackUp/blob/main/Setup/setup10.png)
