@@ -2,6 +2,7 @@
 # THIS IS 100% AI-CREATED (i only tested and made SOME parts of a code)
 #AI-CREATED
 
+![WARNING]([https://img.shields.io/github/license/your-username/your-repo-name?style=flat-square&color=green](https://raw.githubusercontent.com/h53667/YouTube-BackUp/refs/heads/main/INFO.png))
 
 A lightweight yet powerful YouTube media server and downloader for **OpenWrt**-based routers.
 
