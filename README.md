@@ -10,10 +10,8 @@ A lightweight yet powerful YouTube media server and downloader for **OpenWrt**-b
 
 This project allows you to remotely download YouTube videos directly to your router (bypassing restrictions and 403 errors), automatically fetch metadata (author, views, upload date), generate a beautiful web gallery, and stream content to TVs and devices.
 
-[![GitHub Release](https://img.shields.io/github/release/h53667/YouTube-BackUp/)](https://github.com/h53667/YouTube-BackUp//releases)
-[![Github All Releases](https://img.shields.io/github/downloads/h53667/YouTube-BackUp//total.svg)](https://github.com/h53667/YouTube-BackUp//releases)
-[![Github Latest Release](https://img.shields.io/github/downloads/h53667/YouTube-BackUp/latest/total.svg)](https://github.com/h53667/YouTube-BackUp//releases)
-[![ViewCount](https://views.whatilearened.today/views/github/remittor/zapret-openwrt.svg)](https://github.com/remittor/zapret-openwrt)
+![Downloads Latest](https://img.shields.io/github/downloads/h53667/YouTube-BackUp/latest/total)
+[![ViewCount](https://views.whatilearened.today/views/github/h53667/YouTube-BackUp.svg)](https://github.com/h53667/YouTube-BackUp)
 
 ## ✨ Key Features
 
