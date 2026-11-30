@@ -1,5 +1,5 @@
 # 📺 BackUpYT
-# THIS IS 100% AI-CREATED (i only tested and made SOME parts of a code)
+# THIS IS 99% AI-CREATED (i only tested and made SOME parts of a code)
 #AI-CREATED
 
 ## WHEN CHANGING LOOK CLOSER TO THAT YOU PUT TO channels.txt
